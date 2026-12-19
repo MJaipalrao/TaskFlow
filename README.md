@@ -234,7 +234,9 @@ Code0 was used as a development assistant rather than a replacement for independ
 
 Computer Science and Engineering
 
-Developed as a full-stack software development assignment.## Application Screenshots
+Developed as a full-stack software development assignment.
+
+## Application Screenshots
 
 ### Login Page
 ![Login Page](screenshots/login.png)
